@@ -1,0 +1,35 @@
+📁 /home/pi/smart_options/
+├── 📁 config/                 # Configuraciones
+│   ├── settings.py           # Parámetros globales
+│   └── secrets.py            # API keys (no subir a git)
+├── 📁 data/                   # Base de datos SQLite
+│   ├── options.db            # Datos de opciones
+│   └── cache/                # Caché temporal
+├── 📁 scrapers/               # Módulos de extracción
+│   ├── yahoo_options.py      # Datos de opciones YF
+│   ├── congress_trades.py    # Trades de congresistas
+│   ├── institutional.py      # 13F holdings
+│   └── dark_pool.py          # Detección indirecta dark pool
+├── 📁 analysis/               # Motor de análisis
+│   ├── smart_money.py        # Algoritmo principal
+│   ├── success_predictor.py  # ML para tasa de éxito
+│   └── backtest.py           # Validación histórica
+├── 📁 alerts/                 # Sistema de notificaciones
+│   ├── telegram_bot.py       # Bot de Telegram
+│   └── web_push.py           # Notificaciones web
+├── 📁 dashboard/              # Panel web Flask
+│   ├── app.py                # Servidor principal
+│   ├── templates/            # HTML
+│   └── static/               # CSS/JS
+├── 📁 scheduler/              # Programación
+│   └── market_hours.py       # Gestión horario mercado
+├── main.py                    # Orquestador principal
+└── requirements.txt
+
+md config
+md data
+md scrapers
+md analysis
+md alerts
+md dashboard
+md scheduler

@@ -1,0 +1,66 @@
+Listado de rutas de carpetas para el volumen OS
+El número de serie del volumen es EC09-3177
+C:.
+|   estructura.txt
+|   main.py
+|   main_old.py
+|   proyecto carpetas.txt
+|   
++---alerts
+|   |   telegram_bot.py
+|   |   
+|   \---__pycache__
+|           telegram_bot.cpython-311.pyc
+|           
++---analysis
+|   |   smart_money.py
+|   |   
+|   \---__pycache__
+|           smart_money.cpython-311.pyc
+|           
++---config
+|   |   settings.py
+|   |   tickers.py
+|   |   tickers_old.py
+|   |   
+|   \---__pycache__
+|           settings.cpython-311.pyc
+|           tickers.cpython-311.pyc
+|           
++---dashboard
+|   |   app.py
+|   |   
+|   +---templates
+|   |       index.html
+|   |       
+|   \---__pycache__
+|           app.cpython-311.pyc
+|           
++---data
+|   |   database.py
+|   |   options.db
+|   |   ticker_manager.py
+|   |   ticker_manager_old.py
+|   |   universe.json
+|   |   
+|   \---__pycache__
+|           database.cpython-311.pyc
+|           ticker_manager.cpython-311.pyc
+|           
++---scheduler
++---scrapers
+|   |   congress_trades.py
+|   |   etf_universe.py
+|   |   institutional.py
+|   |   yahoo_options - old.py
+|   |   yahoo_options.py
+|   |   
+|   \---__pycache__
+|           congress_trades.cpython-311.pyc
+|           etf_universe.cpython-311.pyc
+|           yahoo_options.cpython-311.pyc
+|           
+\---scripts
+        reset_and_update.py
+        update_universe.py
+        
